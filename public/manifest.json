@@ -1,0 +1,11 @@
+{
+  "name": "HORIZON WORLD",
+  "short_name": "Horizon World",
+  "description": "Open-world realistic 3D racing game set across a seamless Japanese island.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0d0f14",
+  "theme_color": "#ff5a26",
+  "icons": []
+}
