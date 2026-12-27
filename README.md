@@ -5,7 +5,7 @@ A playable 3D open-world racing game built with **Three.js, TypeScript, and Vite
 ## Play & Download
 
 - **Play in Browser (GitHub Pages):** [https://prashant208888.github.io/horizon-world/](https://prashant208888.github.io/horizon-world/)
-- **Android APK Download:** Grab `HORIZON-WORLD.apk` from the [Releases](https://github.com/Prashant208888/horizon-world/releases/latest) page.
+- **Direct Android APK Download:** [HORIZON-WORLD.apk (262 KB)](https://github.com/Prashant208888/horizon-world/raw/main/releases/HORIZON-WORLD.apk)
   - Android 8.0+ (`minSdk 26`, `targetSdk 35`), landscape fullscreen, works 100% offline.
   - Tap the downloaded APK on your phone, allow *Install unknown apps* if prompted, and install.
 
